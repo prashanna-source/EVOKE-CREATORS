@@ -1,0 +1,6 @@
+# Static site: a single self-contained HTML page (no framework, no package manager).
+# The page isn't named index.html, so the build copies it into the publish
+# folder as index.html so it's served at the site root.
+[build]
+  command = "mkdir -p dist && cp 'EVOKE CREATORS (2).html' dist/index.html && cp robots.txt sitemap.xml dist/"
+  publish = "dist"
